@@ -1,0 +1,23 @@
+{
+  "name": "neng-verified",
+  "version": "1.0.0",
+  "description": "Neng, Verified — accountable AI agent on Concordium (CIS-8004/ERC-8004, Verified by Concordium badge, x402, EU AI Act audit trail)",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "demo": "node scripts/demo.mjs",
+    "verify": "node scripts/verify.mjs",
+    "server": "node server/x402-server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@concordium/node-sdk": "^9.5.3",
+    "@concordium/web-sdk": "^12.1.0",
+    "@scure/bip39": "^2.4.0"
+  },
+  "type": "module"
+}

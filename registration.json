@@ -1,0 +1,25 @@
+{
+  "account": "3TqF8oajFNvenohvKuayaFaN72sd3CLtFRVUPfrdpPWGDkEK4C",
+  "cis8Tx": "already-registered",
+  "regTx": "861f5333fe4ac7430a15222f4ab8f4451ed4eadc5c4577d6b84e6d3b7b66d4c0",
+  "solanaPublicKeyHex": "bafd0acdee76be7498c2c931284b48398ef0832d1b3ea78a5a1358663a345099",
+  "agents": {
+    "network": "testnet",
+    "count": 1,
+    "total": 1,
+    "agents": [
+      {
+        "network": "testnet",
+        "token_id": 1684,
+        "owner_account": "3TqF8oajFNvenohvKuayaFaN72sd3CLtFRVUPfrdpPWGDkEK4C",
+        "agent_uri": "https://raw.githubusercontent.com/dzatm/neng-verified/main/agent-card.json",
+        "metadata_hash_hex": "09c41e1e5055e1b1e79f2b61754061923f4d05be77b668f05e7b9ba162c8f4bd",
+        "agent_wallet": "3TqF8oajFNvenohvKuayaFaN72sd3CLtFRVUPfrdpPWGDkEK4C",
+        "status": "Active",
+        "registered_at": "2026-12-03T04:40:56.605+00:00",
+        "last_event_block": 51606867
+      }
+    ]
+  },
+  "registeredAt": "2026-12-03T04:41:07.775Z"
+}
