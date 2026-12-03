@@ -11,9 +11,8 @@ import { verifyLog } from '../lib/audit.mjs';
 
 const KEYDIR = process.env.HOME + '/workspace/user/concordium-testnet';
 const buyer = JSON.parse(readFileSync(KEYDIR + '/buyer-account.json', 'utf8'));
-const registration = JSON.parse(readFileSync(new URL('../registration.json', import.meta.url), 'utf8'));
-const agents = registration.agents?.agents ?? registration.agents ?? [];
-const badge = (Array.isArray(agents) ? agents[0] : agents)?.token_address;
+const cardMeta = JSON.parse(readFileSync(new URL('../card-meta.json', import.meta.url), 'utf8'));
+const badge = cardMeta.token_address;
 
 const log = (...a) => console.log('\n>>>', ...a);
 
